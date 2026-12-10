@@ -1,3 +1,6 @@
+> [!NOTE]
+> このリポジトリは **[hengin-eer/skills](https://github.com/hengin-eer/skills)**（`skills/gh-personal-pr/`）へ統合・移行しました。今後の更新は統合先で行います。
+
 # Codex Personal Skills
 
 個人で利用するCodexスキルを管理するリポジトリです。
